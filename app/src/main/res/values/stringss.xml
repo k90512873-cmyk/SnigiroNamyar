@@ -1,0 +1,25 @@
+<resources>
+    <string name="welcome_text">Hello! Please select your legitimate Rayman Origins dump from any of your consoles! (PS3, Xbox 360, Wii, PS Vita, PC, 3DS)</string>
+    <string name="btn_import_file">Import File</string>
+    <string name="btn_single_folder">Select Dump Folder</string>
+    <string name="all_dumps_hint">Select a shared folder containing all your dumps — this is required to unlock the library:</string>
+    <string name="btn_all_dumps">Select All Dumps Storage Folder</string>
+    <string name="btn_next">Next</string>
+    <string name="update_title">Update available: %1$s</string>
+    <string name="update_body">A new release is available on GitHub. Download now?</string>
+    <string name="update_download">Download</string>
+    <string name="update_later">Later</string>
+    <string name="settings_title">Console Settings</string>
+    <string name="select_console_hint">Select a console to configure core &amp; graphics:</string>
+    <string name="core_section">Emulator Core</string>
+    <string name="core_installed">Core installed</string>
+    <string name="core_missing">Core not downloaded</string>
+    <string name="btn_download_core">Download Core</string>
+    <string name="graphics_section">Graphics &amp; Performance</string>
+    <string name="renderer_label">Graphics API</string>
+    <string name="resolution_label">Internal Resolution</string>
+    <string name="fps_label">Frame Rate Limit</string>
+    <string name="vsync_label">V-Sync</string>
+    <string name="btn_play">Play</string>
+    <string name="empty_library">No dumps found in the selected folder.</string>
+</resources>
