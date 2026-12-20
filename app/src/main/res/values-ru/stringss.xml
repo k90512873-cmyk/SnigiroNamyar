@@ -1,0 +1,25 @@
+<resources>
+    <string name="welcome_text">Здравствуйте! Укажите пожалуйста свой лицензионный дамп Rayman Origins с вашей любой консоли! (PS3, Xbox 360, Wii, PS Vita, PC, 3DS)</string>
+    <string name="btn_import_file">Импорт Файла</string>
+    <string name="btn_single_folder">Указать Папку с дампом</string>
+    <string name="all_dumps_hint">Укажите общую папку хранения всех дампов — после этого станет активна кнопка «Дальше»:</string>
+    <string name="btn_all_dumps">Указать Папку хранения всех дампов</string>
+    <string name="btn_next">Дальше</string>
+    <string name="update_title">Доступно обновление: %1$s</string>
+    <string name="update_body">Вышла новая версия в репозитории GitHub. Скачать сейчас?</string>
+    <string name="update_download">Скачать</string>
+    <string name="update_later">Позже</string>
+    <string name="settings_title">Настройки консолей</string>
+    <string name="select_console_hint">Выберите консоль для настройки ядра и графики:</string>
+    <string name="core_section">Ядро эмуляции</string>
+    <string name="core_installed">Ядро установлено</string>
+    <string name="core_missing">Ядро не скачано</string>
+    <string name="btn_download_core">Скачать ядро</string>
+    <string name="graphics_section">Графика и производительность</string>
+    <string name="renderer_label">Графический движок (API)</string>
+    <string name="resolution_label">Масштаб разрешения</string>
+    <string name="fps_label">Ограничение FPS</string>
+    <string name="vsync_label">Вертикальная синхронизация (V-Sync)</string>
+    <string name="btn_play">Играть</string>
+    <string name="empty_library">В выбранной папке дампы не найдены.</string>
+</resources>
