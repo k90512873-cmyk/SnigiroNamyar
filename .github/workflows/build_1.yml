@@ -1,4 +1,4 @@
-name: Build SnigiroNamyar APK 1
+name: Build SnigiroNamyar APK 2
 
 on:
   push:
@@ -10,6 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Clone Official Vita3K-Android Engine
+        run: |
+          if [ ! -d "cores/psvita/src/vita3k" ]; then
+            git clone --depth 1 --recurse-submodules --shallow-submodules "https://github.com" cores/psvita/src
+          fi
 
       - name: Download & Bundle Real ARM64 Cores (Wii & 3DS)
         run: |
