@@ -20,7 +20,7 @@ object UpdateChecker {
         try {
             val apiUri = Uri.Builder()
                 .scheme("https")
-                .authority("github.com")
+                .authority("api.github.com")
                 .appendPath("repos")
                 .appendPath(GITHUB_USER)
                 .appendPath(REPO_NAME)
